@@ -61,3 +61,4 @@ artifacts
 *.AppImage*
 /install*
 vulkansdk*.exe
+/.cache
