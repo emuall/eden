@@ -97,6 +97,7 @@ abstract class SettingsItem(
         const val TYPE_INPUT_PROFILE = 10
         const val TYPE_STRING_INPUT = 11
         const val TYPE_SPINBOX = 12
+        const val TYPE_PATH = 13
 
         const val FASTMEM_COMBINED = "fastmem_combined"
 

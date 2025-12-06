@@ -27,7 +27,8 @@ object Settings {
         SECTION_APP_SETTINGS(R.string.app_settings),
         SECTION_DEBUG(R.string.preferences_debug),
         SECTION_EDEN_VEIL(R.string.eden_veil),
-        SECTION_APPLETS(R.string.applets_menu);
+        SECTION_APPLETS(R.string.applets_menu),
+        SECTION_CUSTOM_PATHS(R.string.preferences_custom_paths);
     }
 
     fun getPlayerString(player: Int): String =
