@@ -23,6 +23,7 @@ EdenModule(
         Qt6::Concurrent
         Vulkan::UtilityHeaders
         frontend_common
+        qt_common
 )
 
 target_link_libraries(EdenInterface PRIVATE Qt6::Core)
